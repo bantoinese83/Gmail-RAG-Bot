@@ -1,0 +1,40 @@
+# Virtual environments
+venv/
+.venv/
+env/
+.Python
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Build / distribution
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Local tooling noise
+.DS_Store
+.idea/
+.vscode/
+
+# Logs & databases
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets / tokens
+.env
+.env.*
+credentials.json
+token.json
+secrets/
+*.pem
+*.pfx
+*.p12
+*.key
